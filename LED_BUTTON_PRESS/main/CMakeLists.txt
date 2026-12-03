@@ -1,4 +1,8 @@
-idf_component_register(SRCS "button_poll_main.c" "functions.c" "gpioinitialise.c" "button_interupt_main.c"
+idf_component_register(SRCS 
+                                "functions1.c"
+                                "gpioinitialise1.c"
+                                "button_event_main.c"
                     INCLUDE_DIRS "."
                     REQUIRES esp_driver_gpio
+                    REQUIRES esp_event
 )
