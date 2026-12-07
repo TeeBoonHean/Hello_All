@@ -14,8 +14,8 @@ void app_main(void)
 
     while(1){
     gpio_set_level(gpio_pin, 1 );
-    vTaskDelay(pdMS_TO_TICKS(1000));
+    vTaskDelay(pdMS_TO_TICKS(500));
     gpio_set_level(gpio_pin, 0 );
-    vTaskDelay(pdMS_TO_TICKS(1000));
+    vTaskDelay(pdMS_TO_TICKS(500));
     }
 }
