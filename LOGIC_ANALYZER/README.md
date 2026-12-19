@@ -19,3 +19,7 @@
 - Light 
 - Switch 
 
+
+
+what i learn
+- circular buffer
